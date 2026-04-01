@@ -1,0 +1,2 @@
+# Automation_Playwright_Script
+Automation_Playwright_Script sample - TypeScript
